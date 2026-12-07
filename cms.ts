@@ -9,6 +9,12 @@ cms.document("home: The profile page", "src:index.yml", [
     value: "layouts/home.vto",
   },
   {
+    type: "text",
+    name: "lang",
+    label: "Language",
+    description: "Site language",
+  },
+  {
     type: "object",
     name: "header",
     description: "The header of the page",

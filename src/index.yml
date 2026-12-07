@@ -11,51 +11,51 @@ metas:
   generator: true
 links:
   - text: Website
-    href: 'https://lume.land'
-    bg_color: '#ffffff'
-    color: '#000000'
+    href: "https://lume.land"
+    bg_color: "#ffffff"
+    color: "#000000"
     only_icon: false
-  - text: '@lume@fosstodon.org'
+  - text: "@lume@fosstodon.org"
     type: mastodon
-    href: 'https://fosstodon.org/@lume'
-    bg_color: '#6364ff'
-    color: '#ffffff'
+    href: "https://fosstodon.org/@lume"
+    bg_color: "#6364ff"
+    color: "#ffffff"
     only_icon: true
   - text: GitHub
     type: github
-    href: 'https://github.com/lumeland/'
-    bg_color: '#181717'
-    color: '#ffffff'
+    href: "https://github.com/lumeland/"
+    bg_color: "#181717"
+    color: "#ffffff"
     only_icon: true
   - text: Spotify
     type: spotify
-    href: 'https://open.spotify.com/user/oscarotero'
-    bg_color: '#1ed760'
-    color: '#000000'
+    href: "https://open.spotify.com/user/oscarotero"
+    bg_color: "#1ed760"
+    color: "#000000"
     only_icon: false
   - text: Discord
     type: discord
-    href: 'https://discord.gg/YbTmpACHWB'
-    bg_color: '#5865f2'
-    color: '#ffffff'
+    href: "https://discord.gg/YbTmpACHWB"
+    bg_color: "#5865f2"
+    color: "#ffffff"
     only_icon: false
   - text: Open Collective
     type: opencollective
-    href: 'https://opencollective.com/lume'
-    bg_color: '#7fadf2'
-    color: '#000000'
+    href: "https://opencollective.com/lume"
+    bg_color: "#7fadf2"
+    color: "#000000"
     only_icon: false
   - text: Bluesky
     type: bluesky
-    href: 'https://bsky.app/profile/lume.land'
-    bg_color: '#1185fe'
-    color: '#ffffff'
+    href: "https://bsky.app/profile/lume.land"
+    bg_color: "#1185fe"
+    color: "#ffffff"
     only_icon: true
   - text: NPM
     type: npm
-    href: 'https://npmx.dev/org/lumeland?updated=year'
-    bg_color: '#cb3837'
-    color: '#ffffff'
+    href: "https://npmx.dev/org/lumeland?updated=year"
+    bg_color: "#cb3837"
+    color: "#ffffff"
     only_icon: true
 footer: >-
   Powered by [Lume](https://lume.land) &

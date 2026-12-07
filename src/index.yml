@@ -1,4 +1,5 @@
 layout: layouts/base.vto
+lang: en
 header:
   title: Lume Land
   description: I make static websites.
